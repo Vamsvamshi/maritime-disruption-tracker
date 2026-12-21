@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T18:06:59.396Z",
+    "last_updated": "2026-12-21T00:53:32.493Z",
     "method": "Automated refresh from incidents + public market quotes; curated structural assets retained.",
     "notes": "Values are directional and should be validated against latest primary publications before external use.",
     "automation": {
@@ -148,7 +148,7 @@
     ]
   },
   "shipping_disruptions": {
-    "incidents": 10936,
+    "incidents": 10954,
     "products": [
       "CRUDE",
       "LNG",
@@ -159,7 +159,7 @@
       "GAS"
     ],
     "affected_capacity_mbd": 25,
-    "intensity_index_0_100": 11,
+    "intensity_index_0_100": 10,
     "source_refs": [
       "Dashboard incident feed (CENTCOM/UKMTO/public reporting)",
       "UKMTO advisories",
@@ -693,13 +693,14 @@
       "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time",
+      "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time"
     ]
   },
   "shipping_rates_trend": {
-    "vlcc_td3c_usd_day": 5953477,
-    "suezmax_td20_usd_day": 4342589,
-    "aframax_med_usd_day": 3782171,
+    "vlcc_td3c_usd_day": 5655803,
+    "suezmax_td20_usd_day": 4125460,
+    "aframax_med_usd_day": 3593062,
     "trend_30d": "Stable to lower",
     "source_refs": [
       "Baltic Exchange (benchmark conventions)",
@@ -708,9 +709,9 @@
     ]
   },
   "insurance_freight": {
-    "war_risk_hormuz_pct_hull": 0.81,
-    "war_risk_red_sea_pct_hull": 0.59,
-    "freight_premium_usd_bbl": 1.38,
+    "war_risk_hormuz_pct_hull": 0.8,
+    "war_risk_red_sea_pct_hull": 0.58,
+    "freight_premium_usd_bbl": 1.37,
     "trend_30d": "Stable",
     "source_refs": [
       "Lloyd's market commentary",
