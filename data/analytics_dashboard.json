@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22T20:09:49.529Z",
+    "last_updated": "2026-12-23T01:56:20.792Z",
     "method": "Automated refresh from incidents + public market quotes; curated structural assets retained.",
     "notes": "Values are directional and should be validated against latest primary publications before external use.",
     "automation": {
@@ -148,7 +148,7 @@
     ]
   },
   "shipping_disruptions": {
-    "incidents": 11105,
+    "incidents": 11136,
     "products": [
       "CRUDE",
       "LNG",
@@ -698,13 +698,14 @@
       "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time",
+      "Yahoo Finance fetch unavailable at run time",
       "Yahoo Finance fetch unavailable at run time"
     ]
   },
   "shipping_rates_trend": {
-    "vlcc_td3c_usd_day": 4606687,
-    "suezmax_td20_usd_day": 3360214,
-    "aframax_med_usd_day": 2926572,
+    "vlcc_td3c_usd_day": 4376353,
+    "suezmax_td20_usd_day": 3192203,
+    "aframax_med_usd_day": 2780243,
     "trend_30d": "Stable to lower",
     "source_refs": [
       "Baltic Exchange (benchmark conventions)",
